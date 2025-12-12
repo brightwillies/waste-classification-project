@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Waste Classification Upload</title>
+</head>
+<body>
+
+    <h1>Upload Trash Image</h1>
+
+    <form action="http://127.0.0.1:5000/predict" method="POST" enctype="multipart/form-data">
+        <label>Select image:</label><br><br>
+        <input type="file" name="file" accept="image/*" required>
+        <br><br>
+        <button type="submit">Upload & Predict</button>
+    </form>
+
+</body>
+</html>

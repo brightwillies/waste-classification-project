@@ -1,0 +1,15 @@
+frontend/fvenv/
+frontend/fvenv/**
+frontend/fvenv/
+frontend/fvenv/**
+frontend/__pycache__/
+frontend/__pycache__/**
+
+Backend/__pycache__/
+Backend/__pycache__/**
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+virtualenv/
